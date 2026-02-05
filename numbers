@@ -1,0 +1,31 @@
+//Number Guessing Game//
+
+#include <iostream>
+#include <cstdlib>
+#include <ctime>
+
+using namespace std;
+
+int main() {
+    cout << "Number Guessing Game!\n";
+
+    srand(time(0));
+    int guess;
+    int num = rand() % 10 + 1;
+    
+
+    while (true) {
+        cout << "Enter a number 1-10\n";
+        cin >> guess;
+
+        if (guess == num) {
+            cout << "Correct! Great guess!\n";
+            break; 
+        }
+        else {
+            cout << "Wrong guess. Better luck next time.";
+        }
+    }
+       
+        return 0;
+}
